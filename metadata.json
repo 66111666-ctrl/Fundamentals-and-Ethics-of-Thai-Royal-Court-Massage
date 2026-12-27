@@ -1,0 +1,6 @@
+{
+  "name": "Thai Royal Court Massage — Fundamentals and Ethics",
+  "description": "Bilingual (TH/EN) interactive learning guide on the fundamentals, ethics, safety, posture preparation, pressure principles, basic line sequence, and video demonstration of Thai Royal Court massage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
